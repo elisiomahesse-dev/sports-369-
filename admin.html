@@ -1,0 +1,37 @@
+<!doctype html><html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Admin — Sports 369!</title><link rel="stylesheet" href="css/style.css"><link rel="icon" href="images/favicon-192.png"></head><body>
+<header class="container header"><a class="brand" href="index.html"><div class="logo">S369!</div><div><div style="font-weight:800">Sports 369! — Admin</div><div class="small">Painel de gestão</div></div></a>
+<nav class="nav"><a href="index.html">Início</a><a href="blog.html">Blog</a><a href="admin.html">Admin</a><span class="lang-toggle"><button class="small">PT</button> <button class="small">EN</button></span></nav></header>
+<main class="container">
+  <div style="width:100%; height:140px; background-image:url('images/hero-small.jpg'); background-size:cover; border-radius:8px; margin-bottom:12px"></div>
+  <div class="admin-note">Painel local — dados guardados no navegador. Faça exportação regular.</div>
+  <section style="margin-top:16px" class="form card"><div class="card-content">
+    <div id="login-area">
+      <label class="label">Usuário</label><input id="user" placeholder="admin" style="padding:8px;width:100%;border-radius:8px;border:1px solid #e6e9ef">
+      <label class="label">Senha</label><input id="pass" type="password" placeholder="12345" style="padding:8px;width:100%;border-radius:8px;border:1px solid #e6e9ef">
+      <div style="margin-top:8px"><button id="btn-login" class="button">Entrar</button></div>
+    </div>
+    <div id="admin-area" style="display:none;margin-top:12px">
+      <h3>Novo / Editar artigo</h3>
+      <label class="label">Título</label><input id="title" placeholder="Título do artigo" style="padding:8px;width:100%;border-radius:8px;border:1px solid #e6e9ef">
+      <label class="label">Categoria</label>
+      <select id="category" style="padding:8px;border-radius:8px;border:1px solid #e6e9ef">
+        <option>Futebol</option><option>Basquete</option><option>Atletismo</option><option>Ténis</option><option>Outros</option>
+      </select>
+      <label class="label">Tags (separadas por vírgula)</label><input id="tags" placeholder="ex: clássico, gol, análise">
+      <label class="label">Imagem (upload local) — será guardada no navegador</label><input id="imagefile" type="file" accept="image/*"><img id="preview" class="upload-preview" src="images/default.jpg" alt="preview">
+      <label class="label">Resumo curto</label><textarea id="excerpt" rows="2" style="width:100%"></textarea>
+      <label class="label">Conteúdo (HTML permitido)</label><textarea id="content" rows="8" style="width:100%"></textarea>
+      <div class="controls">
+        <button id="save" class="button">Publicar / Atualizar</button>
+        <button id="clear" class="small">Limpar</button>
+        <button id="export" class="small">Exportar JSON</button>
+        <label class="small">Importar JSON <input id="importfile" type="file" accept=".json"></label>
+        <button id="logout" class="small">Sair</button>
+      </div>
+      <hr style="margin:12px 0">
+      <h3>Artigos</h3><div id="existing">Carregando...</div>
+    </div>
+  </div></section>
+</main>
+<footer class="container footer">Imagens por Unsplash / Pexels · © Sports 369! · Todos os direitos reservados</footer>
+<script src="js/admin.js"></script></body></html>
